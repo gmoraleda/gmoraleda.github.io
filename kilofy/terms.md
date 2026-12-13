@@ -1,6 +1,6 @@
 **Terms & Conditions**
 
-These terms and conditions apply to all mobile apps published by Guillermo Moraleda (hereby referred to as "Service Provider"), including Kilofy, Tadaima Widgets and Measurette (each hereby referred to as "Application").
+These terms and conditions apply to all mobile apps published by Guillermo Moraleda (hereby referred to as "Service Provider"), including Kilofy, Tadaima Widgets, Measurette and travelcash (each hereby referred to as "Application").
 
 Upon downloading or utilizing the Application, you are automatically agreeing to the following terms. It is strongly advised that you thoroughly read and understand these terms prior to using the Application. Unauthorized copying, modification of the Application, any part of the Application, or our trademarks is strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into other languages, or create derivative versions are not permitted. All trademarks, copyrights, database rights, and other intellectual property rights related to the Application remain the property of the Service Provider.
 
@@ -11,6 +11,9 @@ The Application stores and processes personal data that you have provided to the
 Please note that the Application utilizes third-party services that have their own Terms and Conditions. Below are the links to the Terms and Conditions of the third-party service providers used by the Application:
 
 - [Google Play Services](https://policies.google.com/terms)
+- [ExchangeRate-API](https://www.exchangerate-api.com/terms) (travelcash exchange rates)
+
+In travelcash, exchange rates are provided for information only and may differ from the rate your bank or card provider applies.
 
 Please be aware that the Service Provider does not assume responsibility for certain aspects. Some functions of the Application require an active internet connection, which can be Wi-Fi or provided by your mobile network provider. The Service Provider cannot be held responsible if the Application does not function at full capacity due to lack of access to Wi-Fi or if you have exhausted your data allowance.
 
