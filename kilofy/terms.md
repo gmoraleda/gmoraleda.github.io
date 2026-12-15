@@ -33,7 +33,7 @@ These terms and conditions are effective as of 2025-06-23
 
 **Contact Us**
 
-If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at moraleda@gmx.net.
+If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at gm-apps@gmx.net.
 
 ---
 

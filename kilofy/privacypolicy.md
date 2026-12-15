@@ -37,11 +37,11 @@ You can stop all collection of information by an Application by uninstalling it.
 
 Purchase records are kept by Apple and RevenueCat for as long as needed to provide your purchases and to meet legal obligations. Crash reports are kept for a limited time and then deleted.
 
-You can request access to, or deletion of, any data related to your use of an Application by contacting the Service Provider at moraleda@gmx.net. They will respond in a reasonable time. You can manage or cancel subscriptions in your App Store account settings.
+You can request access to, or deletion of, any data related to your use of an Application by contacting the Service Provider at gm-apps@gmx.net. They will respond in a reasonable time. You can manage or cancel subscriptions in your App Store account settings.
 
 **Children**
 
-The Applications are not directed at children under the age of 13, and the Service Provider does not knowingly collect personal information from them. If you are a parent or guardian and believe your child has provided personal information, please contact the Service Provider at moraleda@gmx.net so it can be deleted.
+The Applications are not directed at children under the age of 13, and the Service Provider does not knowingly collect personal information from them. If you are a parent or guardian and believe your child has provided personal information, please contact the Service Provider at gm-apps@gmx.net so it can be deleted.
 
 **Security**
 
@@ -59,4 +59,4 @@ By using an Application, you are consenting to the processing of your informatio
 
 **Contact Us**
 
-If you have any questions about privacy while using an Application, please contact the Service Provider via email at moraleda@gmx.net.
+If you have any questions about privacy while using an Application, please contact the Service Provider via email at gm-apps@gmx.net.
